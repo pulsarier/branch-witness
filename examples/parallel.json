@@ -1,0 +1,41 @@
+{
+  "start": "color",
+  "questions": {
+    "color": {
+      "choices": [
+        "blue",
+        "red"
+      ],
+      "rules": [
+        {
+          "when": {
+            "color": "blue"
+          },
+          "to": "size"
+        },
+        {
+          "when": {},
+          "to": "size"
+        }
+      ]
+    },
+    "size": {
+      "choices": [
+        "small",
+        "large"
+      ],
+      "rules": [
+        {
+          "when": {
+            "size": "small"
+          },
+          "to": "END"
+        },
+        {
+          "when": {},
+          "to": "END"
+        }
+      ]
+    }
+  }
+}

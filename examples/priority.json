@@ -1,0 +1,35 @@
+{
+  "start": "member",
+  "questions": {
+    "member": {
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "rules": [
+        {
+          "when": {},
+          "to": "END"
+        },
+        {
+          "when": {
+            "member": "yes"
+          },
+          "to": "benefits"
+        }
+      ]
+    },
+    "benefits": {
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "rules": [
+        {
+          "when": {},
+          "to": "END"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "start": "employed",
+  "questions": {
+    "employed": {
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "rules": [
+        {
+          "when": {
+            "employed": "yes"
+          },
+          "to": "work"
+        },
+        {
+          "when": {},
+          "to": "END"
+        }
+      ]
+    },
+    "work": {
+      "choices": [
+        "remote",
+        "office"
+      ],
+      "rules": [
+        {
+          "when": {
+            "employed": "no"
+          },
+          "to": "job_search"
+        },
+        {
+          "when": {},
+          "to": "END"
+        }
+      ]
+    },
+    "job_search": {
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "rules": [
+        {
+          "when": {},
+          "to": "END"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "start": "used",
+  "questions": {
+    "used": {
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "rules": [
+        {
+          "when": {
+            "used": "yes"
+          },
+          "to": "rating"
+        },
+        {
+          "when": {},
+          "to": "reason"
+        }
+      ]
+    },
+    "rating": {
+      "choices": [
+        "good",
+        "bad"
+      ],
+      "rules": [
+        {
+          "when": {
+            "rating": "bad"
+          },
+          "to": "details"
+        },
+        {
+          "when": {},
+          "to": "END"
+        }
+      ]
+    },
+    "details": {
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "rules": [
+        {
+          "when": {},
+          "to": "END"
+        }
+      ]
+    },
+    "reason": {
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "rules": [
+        {
+          "when": {},
+          "to": "END"
+        }
+      ]
+    }
+  }
+}

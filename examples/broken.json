@@ -1,0 +1,49 @@
+{
+  "start": "start",
+  "questions": {
+    "start": {
+      "choices": [
+        "repeat",
+        "skip",
+        "done"
+      ],
+      "rules": [
+        {
+          "when": {
+            "start": "repeat"
+          },
+          "to": "follow"
+        },
+        {
+          "when": {
+            "start": "done"
+          },
+          "to": "END"
+        }
+      ]
+    },
+    "follow": {
+      "choices": [
+        "back"
+      ],
+      "rules": [
+        {
+          "when": {},
+          "to": "start"
+        }
+      ]
+    },
+    "orphan": {
+      "choices": [
+        "yes",
+        "no"
+      ],
+      "rules": [
+        {
+          "when": {},
+          "to": "END"
+        }
+      ]
+    }
+  }
+}
